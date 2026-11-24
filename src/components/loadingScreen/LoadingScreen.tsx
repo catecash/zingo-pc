@@ -843,7 +843,7 @@ class LoadingScreen extends Component<LoadingScreenProps, LoadingScreenState> {
     return (
       <div className={`${cstyles.verticalflex} ${cstyles.center} ${styles.loadingcontainer}`}>
         <div style={{ marginTop: "50px", marginBottom: "20px" }}>
-          <Logo readOnly={false} onlyVersion={false} />
+          <Logo readOnly={false} onlyVersion={false} chainName={currentWallet?.chain_name} />
         </div>
         {/* Always rendered, unlike the block below, which needs a wallet to
             exist. A launch that stops before there is one showed a bare logo,

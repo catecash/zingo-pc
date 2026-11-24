@@ -437,6 +437,7 @@ export default class RPC {
    */
   static currencyForChain(chain: ServerChainNameEnum | undefined): string {
     if (!chain) return "";
+    if (chain === ServerChainNameEnum.catecashDevnetChainName) return "CATE";
     return chain === ServerChainNameEnum.mainChainName ? "ZEC" : "TAZ";
   }
 

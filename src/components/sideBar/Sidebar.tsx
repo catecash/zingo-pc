@@ -604,7 +604,7 @@ const Sidebar: React.FC<SidebarProps> = ({ doRescan }) => {
       <MixnetModal modalIsOpen={mixnetModalIsOpen} closeModal={() => setMixnetModalIsOpen(false)} />
 
       <div className={`${cstyles.center} ${styles.sidebarlogobg}`}>
-        <Logo readOnly={readOnly} onlyVersion={false} />
+        <Logo readOnly={readOnly} onlyVersion={false} chainName={currentWallet?.chain_name} />
       </div>
 
       <div className={styles.sidebar}>
