@@ -44,6 +44,8 @@ Using a version manager avoids polluting your system with multiple Node.js insta
 
 ```bash
 # Example on Arch Linux
+
+[Get started with Codex](CODEX.md): installation, credentials, launch, and monitoring.
 paru -S nvm
 nvm install 22.18.0
 nvm use 22.18.0
